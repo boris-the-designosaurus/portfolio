@@ -74,7 +74,7 @@ export function ContactFooter() {
         }
       `}</style>
       <footer className="w-full font-['Poppins',sans-serif]" id="contact">
-        <div className="flex flex-col items-start gap-6 rounded-t-[32px] bg-[#F3F0ED] p-6 sm:p-10 lg:p-15">
+        <div className="flex flex-col items-start gap-6 rounded-t-[32px] bg-[#F3EEE8] p-6 sm:p-10 lg:p-15">
           <h2 className="mb-0 mt-0 text-[28px] font-semibold leading-[1.3] text-[#0f1629]">Contact</h2>
           <div className="flex w-full flex-col items-start gap-6 sm:flex-row sm:gap-6">
             <img src="/images/jonathan.png" alt="Jonathan Warrecker" className="h-16 w-16 shrink-0 rounded-full object-cover sm:h-20 sm:w-20" />

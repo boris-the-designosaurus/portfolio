@@ -261,7 +261,7 @@ function ProjectCarousel({
           {intro}
         </p>
       ) : null}
-      <div ref={galleryRef} className="-mx-px -mb-px overflow-clip rounded-[32px] bg-[#EEEBE9]">
+      <div ref={galleryRef} className="-mx-px -mb-px overflow-clip rounded-[32px] bg-[#F3EEE8]">
 
         <div className="group/carousel relative">
         <div className="pointer-events-none absolute inset-0 z-10 box-border pt-16">
@@ -316,7 +316,7 @@ function ProjectCarousel({
         </div>
         </div>
         <div ref={captionDockRef} className="relative z-20 md:sticky md:bottom-0">
-          <div className="bg-[#EEEBE9] [clip-path:inset(0_round_0_0_32px_32px)]">
+          <div className="bg-[#F3EEE8] [clip-path:inset(0_round_0_0_32px_32px)]">
           <div ref={captionTrackRef} className="flex will-change-transform">
             {projects.map((project, index) => (
               <figcaption

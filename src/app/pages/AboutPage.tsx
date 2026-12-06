@@ -105,7 +105,7 @@ export function AboutPage() {
         </div>
 
       <section aria-labelledby="experience-heading" className="w-full">
-        <div className="sm:p-10 gap-6 rounded-[32px] bg-[#F3F0ED] p-6 sm:p-10 lg:p-15">
+        <div className="sm:p-10 gap-6 rounded-[32px] bg-[#F3EEE8] p-6 sm:p-10 lg:p-15">
           <div className="mb-6 flex items-center justify-between gap-4">
             <h2 id="experience-heading" className="m-0 text-[28px] font-semibold leading-[1.3] text-[#0f1629]">
               Experience

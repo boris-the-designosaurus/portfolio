@@ -41,7 +41,7 @@ export function OntraportInboxPage() {
             <h2 className="mb-1 mt-0 text-[30px] font-medium leading-[1.3]">
               Businesses rely on customer communication to build relationships, resolve issues, and move opportunities forward.
             </h2>
-            <p className="m-0 text-[24px] font-regular leading-[1.5] tracking-[0]">
+            <p className="m-0 text-[22px] font-light leading-[1.5] tracking-[0]">
               At the time, many teams relied on shared inboxes and separate messaging tools. Ontraport wanted to centralize those conversations and route them to the right person or team, while connecting communication directly to customer data such as purchase history and contact activity.
             </p>
             <div className="mt-4 grid gap-6 border-t border-[#E5E7EB] pt-6 sm:grid-cols-3 sm:gap-8">
@@ -88,12 +88,12 @@ export function OntraportInboxPage() {
             <p className="mb-4 mt-0 text-[30px] font-medium leading-[1.3]">
               Central hub for managing one-on-one conversations with leads and clients.
             </p>
-            <p className="m-0 text-[24px] font-regular leading-[1.5] tracking-[0]">
+            <p className="m-0 text-[22px] font-light leading-[1.5] tracking-[0]">
             We created a centralized inbox for email, SMS, and web chat, with filters and routing to get conversations to the right team or person. Customer context lived alongside each conversation, while automation handled follow-up, business hours, escalation, and website chat.            </p>
           </div>
         </section>
 
-        <section className="overflow-hidden rounded-[28px] bg-[#EEEBE9]">
+        <section className="overflow-hidden rounded-[28px] bg-[#F3EEE8]">
           <div className="flex min-h-[254px] flex-col items-center justify-center p-6 text-center sm:p-[60px]">
             <h2 className="mb-4 mt-0 text-[32px] font-medium leading-[1.3]">A shared view of every conversation</h2>
             <p className="m-0 max-w-[800px] text-[20px] font-normal leading-[1.5]">
@@ -110,7 +110,7 @@ export function OntraportInboxPage() {
         </section>
 
 
-         <section className="overflow-hidden rounded-[28px] bg-[#EEEBE9]">
+         <section className="overflow-hidden rounded-[28px] bg-[#F3EEE8]">
           <div className="flex min-h-[254px] flex-col items-center justify-center p-6 text-center sm:p-[60px]">
             <h2 className="mb-4 mt-0 text-[32px] font-medium leading-[1.3]">Bring the conversation to your website</h2>
             <p className="m-0 max-w-[800px] text-[20px] font-normal leading-[1.5]">
@@ -127,7 +127,7 @@ export function OntraportInboxPage() {
         </section>
 
 
-                <section className="overflow-hidden rounded-[28px] bg-[#EEEBE9]">
+                <section className="overflow-hidden rounded-[28px] bg-[#F3EEE8]">
           <div className="flex min-h-[254px] flex-col items-center justify-center p-6 text-center sm:p-[60px]">
             <h2 className="mb-4 mt-0 text-[32px] font-medium leading-[1.3]">Answers after hours</h2>
             <p className="m-0 max-w-[800px] text-[20px] font-normal leading-[1.5]">
@@ -152,7 +152,7 @@ export function OntraportInboxPage() {
             <p className="m-0 text-[32px] font-medium leading-[1.4]">
               Inbox centralized text and email conversations across channels, helping businesses turn customer messages into sales opportunities. It also generated additional revenue for Ontraport through upgrades from existing customers and helped attract new customers seeking shared messaging.
             </p>
-            <div className="grid gap-5 rounded-[24px] bg-[#F3F0ED] p-8 sm:grid-cols-3 sm:p-10">
+            <div className="grid gap-5 rounded-[24px] bg-[#F3EEE8] p-8 sm:grid-cols-3 sm:p-10">
               {[
                 { value: '1.2m', label: 'Additional revenue in the first year.', icon: 'up' },
                 { value: '4.2%', label: 'Existing self-serve users upgraded to premium within 90 days.', icon: 'up' },
@@ -176,13 +176,13 @@ export function OntraportInboxPage() {
         </section>
 
         <UpNextSection
-          title="More work"
-          description="A CRM redesign with an AI assistant, plus product launch collateral and illustrations."
-          tags={['CRM Redesign', 'Marketing', 'Illustration']}
-          href="/more-work"
-          imageSrc="/images/thumb-OP.png"
-          imageAlt="Preview of the More work collection"
-          logoSrc="/images/Logo.svg"
+          title="Local Legends"
+          description="AI-first league management for adult rec league commissioners."
+          tags={['League management', 'AI workflows', 'Scheduling']}
+          href="/local-legends"
+          imageSrc="/images/ll-overview.png"
+          imageAlt="Preview of the Local Legends league overview"
+          logoSrc="/images/ll-logo.svg"
         />
 
         <ContactFooter />

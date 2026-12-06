@@ -41,7 +41,7 @@ export function OntraportSelfSchedulingPage() {
             <h2 className="mb-1 mt-0 text-[30px] font-medium leading-[1.3]">
               For coaches and consultants to grow their business, every new appointment should bring more opportunity—not more administrative work.
             </h2>
-            <p className="m-0 text-[24px] font-regular leading-[1.5] tracking-[0]">
+            <p className="m-0 text-[22px] font-light leading-[1.5] tracking-[0]">
               Self-scheduling evolved across several releases, connecting calendar availability, online booking, confirmations, reminders, appointment management, invoicing, and payment into one workflow.
             </p>
             <div className="self-scheduling-meta-grid mt-4 grid gap-6 border-t border-[#E5E7EB] pt-6">
@@ -88,13 +88,13 @@ export function OntraportSelfSchedulingPage() {
             <p className="mb-4 mt-0 text-[30px] font-medium leading-[1.3]">
               Automate the workflow from booking to payment.
             </p>
-            <p className="m-0 text-[24px] font-regular leading-[1.5] tracking-[0]">
+            <p className="m-0 text-[22px] font-light leading-[1.5] tracking-[0]">
               Ontraport connected availability, self-scheduling, calendar sync, reminders, appointment records, invoicing, and payment so the workflow could move forward automatically with minimal intervention.
             </p>
           </div>
         </section>
 
-        <div className="overflow-hidden rounded-[28px] bg-[#EEEBE8]">
+        <div className="overflow-hidden rounded-[28px] bg-[#F3EEE8]">
           <section className="flex min-h-[254px] flex-col items-center justify-center px-6 py-10 text-center">
             <h2 className="mb-1 mt-0 text-[30px] font-medium leading-[1.3]">Google Calendar sync</h2>
             <p className="m-0 max-w-[800px] text-[20px] font-normal leading-[1.5]">
@@ -110,7 +110,7 @@ export function OntraportSelfSchedulingPage() {
           </figure>
         </div>
 
-        <div className="overflow-hidden rounded-[28px] bg-[#EEEBE8]">
+        <div className="overflow-hidden rounded-[28px] bg-[#F3EEE8]">
           <section className="flex min-h-[254px] flex-col items-center justify-center px-6 py-10 text-center">
             <h2 className="mb-1 mt-0 text-[30px] font-medium leading-[1.3]">
               Automated reminders added to the workflow
@@ -128,7 +128,7 @@ export function OntraportSelfSchedulingPage() {
           </figure>
         </div>
 
-        <div className="overflow-hidden rounded-[28px] bg-[#EEEBE8]">
+        <div className="overflow-hidden rounded-[28px] bg-[#F3EEE8]">
           <section className="flex min-h-[254px] flex-col items-center justify-center px-6 py-10 text-center">
             <h2 className="mb-1 mt-0 text-[30px] font-medium leading-[1.3]">
               Automated invoicing added to the workflow
@@ -146,7 +146,7 @@ export function OntraportSelfSchedulingPage() {
           </figure>
         </div>
 
-        <div className="overflow-hidden rounded-[28px] bg-[#EEEBE8]">
+        <div className="overflow-hidden rounded-[28px] bg-[#F3EEE8]">
           <section className="flex min-h-[254px] flex-col items-center justify-center px-6 py-10 text-center">
             <h2 className="mb-1 mt-0 text-[30px] font-medium leading-[1.3]">
               Modernized payments and invoicing
@@ -172,7 +172,7 @@ export function OntraportSelfSchedulingPage() {
             <p className="m-0 text-[32px] font-normal leading-[1.4]">
               Self-scheduling reduced the friction of getting an appointment on the calendar while automating the work around it. Clients booked more successfully, appointments were scheduled faster, and automated reminders helped reduce no-shows.
             </p>
-            <div className="grid gap-5 rounded-[24px] bg-[#F3F0ED] p-8 sm:grid-cols-3 sm:p-10">
+            <div className="grid gap-5 rounded-[24px] bg-[#F3EEE8] p-8 sm:grid-cols-3 sm:p-10">
               {[
                 { value: '24%', label: 'Increased booking completion', trend: 'up' },
                 { value: '38%', label: 'Reduced time-to-book', trend: 'down' },
