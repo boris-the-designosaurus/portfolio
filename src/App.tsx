@@ -3,6 +3,7 @@ import { NewHomePageDraft } from './app/pages/NewHomePageDraft'
 import { TeamYouDraftPage } from './app/pages/TeamYouDraftPage'
 import { OntraportSelfSchedulingPage } from './app/pages/OntraportSelfSchedulingPage'
 import { OntraportInboxPage } from './app/pages/OntraportInboxPage'
+import { LocalLegendsPage } from './app/pages/LocalLegendsPage'
 import { AboutPage } from './app/pages/AboutPage'
 import { MoreWorkPage } from './app/pages/MoreWorkPage'
 import { GoogleAnalyticsPageTracker } from './app/components/GoogleAnalyticsPageTracker'
@@ -22,6 +23,7 @@ export default function App() {
         <Route path="/draft/self-scheduling" element={<OntraportSelfSchedulingPage />} />
         <Route path="/inbox" element={<OntraportInboxPage />} />
         <Route path="/draft/inbox" element={<OntraportInboxPage />} />
+        <Route path="/local-legends" element={<LocalLegendsPage />} />
       </Routes>
     </BrowserRouter>
   )

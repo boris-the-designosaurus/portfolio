@@ -19,7 +19,7 @@ export function UpNextSection({
 }: UpNextSectionProps) {
   return (
     <section aria-labelledby="up-next-heading" className="font-['Poppins',sans-serif]">
-        <div className="flex flex-col gap-6 rounded-[32px] bg-[#F3F0ED] p-6 lg:p-15">
+        <div className="flex flex-col gap-6 rounded-[32px] bg-[#F3EEE8] p-6 lg:p-15">
 
        <div className="flex flex-col gap-6 lg:flex-row lg:gap-10">
       <div className="flex min-w-0 flex-1 flex-col items-start gap-2">

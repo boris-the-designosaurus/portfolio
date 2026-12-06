@@ -37,7 +37,7 @@ export function TeamYouDraftPage() {
         .ty-results-label { flex: 1 1 0; min-width: 0; }
         .ty-results-content { flex: 2 1 0; min-width: 0; display: flex; flex-direction: column; gap: 48px; }
         .ty-results-summary { margin: 0; font-size: 31px; font-weight: 400; line-height: 1.4; }
-        .ty-results-card { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center; gap: 20px; padding: 40px; border-radius: 24px; background: #F3F0ED; }
+        .ty-results-card { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center; gap: 20px; padding: 40px; border-radius: 24px; background: #F3EEE8; }
         .ty-result-item { min-width: 0; display: flex; flex-direction: column; gap: 8px; }
         .ty-result-title { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 36px; font-weight: 500; line-height: 1.2; display: flex; align-items: flex-end; }
         .ty-result-check { flex: none; color: #62BE79;}
@@ -103,10 +103,10 @@ export function TeamYouDraftPage() {
             <h2 className="mb-1 mt-0 text-[30px] font-medium leading-[1.3]">
               When anyone can build with a prompt, staying anchored to the user's real context, behavior, and desired outcome becomes more important than ever.
             </h2>
-            <p className="m-0 text-[24px] font-regular leading-[1.5] tracking-[0]">
+            <p className="m-0 text-[22px] font-light leading-[1.5] tracking-[0]">
               As I began using AI throughout my own design process, I noticed it was especially useful when it had the full context behind the work. It could challenge assumptions, keep decisions aligned with business goals and requirements, surface relevant research and patterns, and catch drift before it became rework.
             </p>
-            <p className="m-0 text-[24px] font-regular leading-[1.5] tracking-[0]">
+            <p className="m-0 text-[22px] font-light leading-[1.5] tracking-[0]">
               I designed and built the concept end-to-end, including:<br />
               Product strategy · UX workflow · AI coach behavior · Decision system · Interface &amp; design system · Figma/MCP integration · Claude/Codex prototyping
             </p>
@@ -141,7 +141,7 @@ export function TeamYouDraftPage() {
         </div>
 
         {/* Introduction callout + spec image */}
-        <div style={{ backgroundColor: '#EEEBE9', textAlign: 'center', borderRadius: '32px 32px 32px 32px', width: '100%', overflow: 'hidden' }}>
+        <div style={{ backgroundColor: '#F3EEE8', textAlign: 'center', borderRadius: '32px 32px 32px 32px', width: '100%', overflow: 'hidden' }}>
           <div className="ty-feature-copy" style={{ display: 'flex', flexDirection: 'column',  alignItems: 'center', gap: '8px' }}>
             <p style={{ flex: '1 0 0', minWidth: 0, maxWidth: 800, textAlign: 'center', fontFamily: "'Poppins', sans-serif", fontWeight: 400, fontSize: 29, lineHeight: 'normal', color: '#0f1629', margin: 0 }}>
               Key decisions preserved alongside the final design
@@ -156,7 +156,7 @@ export function TeamYouDraftPage() {
         </div>
 
         {/* Confidence before handoff + editor image */}
-        <div style={{ backgroundColor: '#EEEBE9', textAlign: 'center', borderRadius: '32px 32px 32px 32px', width: '100%', overflow: 'hidden' }}>
+        <div style={{ backgroundColor: '#F3EEE8', textAlign: 'center', borderRadius: '32px 32px 32px 32px', width: '100%', overflow: 'hidden' }}>
           <div className="ty-feature-copy" style={{ display: 'flex', flexDirection: 'column',  alignItems: 'center',  gap: '8px' }}>
             <p style={{ flex: '1 0 0', minWidth: 0, maxWidth: 800, textAlign: 'center', width: '100%', fontFamily: "'Poppins', sans-serif", fontWeight: 400, fontSize: 29, lineHeight: 'normal', color: '#0f1629', margin: 0 }}>
               Confidence before handoff
@@ -171,7 +171,7 @@ export function TeamYouDraftPage() {
         </div>
 
         {/* Turn raw data into the right report */}
-        <div style={{ backgroundColor: '#EEEBE9', textAlign: 'center', borderRadius: '32px 32px 32px 32px', width: '100%', overflow: 'hidden' }}>
+        <div style={{ backgroundColor: '#F3EEE8', textAlign: 'center', borderRadius: '32px 32px 32px 32px', width: '100%', overflow: 'hidden' }}>
           <div className="ty-feature-copy" style={{ display: 'flex', flexDirection: 'column',  alignItems: 'center', gap: '8px' }}>
             <p style={{ flex: '1 0 0', minWidth: 0, maxWidth: 800, textAlign: 'center', width: '100%', fontFamily: "'Poppins', sans-serif", fontWeight: 400, fontSize: 29, lineHeight: 'normal', color: '#0f1629', margin: 0 }}>
               Turn raw data into the right report
@@ -190,7 +190,7 @@ export function TeamYouDraftPage() {
         </div>
 
         {/* Patterns section — centered layout */}
-        <div style={{ backgroundColor: '#EEEBE9', textAlign: 'center', borderRadius: '32px 32px 32px 32px', width: '100%', overflow: 'hidden' }}>
+        <div style={{ backgroundColor: '#F3EEE8', textAlign: 'center', borderRadius: '32px 32px 32px 32px', width: '100%', overflow: 'hidden' }}>
           <div className="ty-feature-copy" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 16 }}>
             <p style={{ textAlign: 'center', maxWidth: 800, fontFamily: "'Poppins', sans-serif", fontWeight: 400, fontSize: 29, lineHeight: 'normal', color: '#0f1629', margin: 0 }}>
               Find Relevant Patterns
@@ -205,7 +205,7 @@ export function TeamYouDraftPage() {
         </div>
 
         {/* Know what to work on next */}
- <div style={{ backgroundColor: '#EEEBE9', textAlign: 'center', borderRadius: '32px 32px 32px 32px', width: '100%', overflow: 'hidden' }}>
+ <div style={{ backgroundColor: '#F3EEE8', textAlign: 'center', borderRadius: '32px 32px 32px 32px', width: '100%', overflow: 'hidden' }}>
           <div className="ty-feature-copy" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 16 }}>
             <p style={{ textAlign: 'center', maxWidth: 800, fontFamily: "'Poppins', sans-serif", fontWeight: 400, fontSize: 29, lineHeight: 'normal', color: '#0f1629', margin: 0 }}>
               Know what to work on next

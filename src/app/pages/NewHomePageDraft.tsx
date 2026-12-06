@@ -4,7 +4,6 @@ import { SiteNavigation } from "../components/SiteNavigation";
 const teamYouLogo = "/images/Logo-teamYou.svg";
 const thumbSelfScheduling = "/images/thumb-selfScheduling.png";
 const thumbInbox = "/images/Thumb-inbox.png";
-const thumbweekdayCommish = "/images/thumb-weekdayCommish.png";
 
 
 export function NewHomePageDraft() {
@@ -83,7 +82,7 @@ export function NewHomePageDraft() {
 
           <div className="wf-grid grid grid-cols-1 gap-6 lg:grid-cols-2 lg:gap-10">
             {cards.map((_, i) => i === 0 ? (
-                <div key={i} className="flex flex-col gap-6 rounded-[24px] bg-[#F2EFEB] p-6 sm:rounded-[32px] sm:p-10" style={{ fontFamily: "'Poppins', sans-serif" }}
+                <div key={i} className="flex flex-col gap-6 rounded-[24px] bg-[#F3EEE8] p-6 sm:rounded-[32px] sm:p-10" style={{ fontFamily: "'Poppins', sans-serif" }}
     >
   <div className="flex flex-col gap-1">
     <img
@@ -134,7 +133,7 @@ export function NewHomePageDraft() {
   </div>
 </div>
               ) : i === 1 ? (
-                <div key={i} className="flex flex-col gap-6 rounded-[24px] bg-[#F2EFEB] p-6 sm:rounded-[32px] sm:p-10" style={{ fontFamily: "'Poppins', sans-serif" }}>
+                <div key={i} className="flex flex-col gap-6 rounded-[24px] bg-[#F3EEE8] p-6 sm:rounded-[32px] sm:p-10" style={{ fontFamily: "'Poppins', sans-serif" }}>
                   <div className="flex flex-col gap-1">
                     <img
                       src="/images/Logo-op.svg"
@@ -183,7 +182,7 @@ export function NewHomePageDraft() {
                   </div>
                 </div>
               ) : i === 2 ? (
-                <div key={i} className="flex flex-col gap-6 rounded-[24px] bg-[#F2EFEB] p-6 sm:rounded-[32px] sm:p-10" style={{ fontFamily: "'Poppins', sans-serif" }}>
+                <div key={i} className="flex flex-col gap-6 rounded-[24px] bg-[#F3EEE8] p-6 sm:rounded-[32px] sm:p-10" style={{ fontFamily: "'Poppins', sans-serif" }}>
                   <div className="flex flex-col gap-1">
                     <img
                       src="/images/Logo-op.svg"
@@ -232,11 +231,11 @@ export function NewHomePageDraft() {
                   </div>
                 </div>
               ) : (
-                <div key={i} className="flex flex-col gap-6 rounded-[24px] bg-[#F2EFEB] p-6 sm:rounded-[32px] sm:p-10" style={{ fontFamily: "'Poppins', sans-serif" }}>
+                <div key={i} className="flex flex-col gap-6 rounded-[24px] bg-[#F3EEE8] p-6 sm:rounded-[32px] sm:p-10" style={{ fontFamily: "'Poppins', sans-serif" }}>
                   <div className="flex flex-col gap-1">
                     <img
                       src="/images/Logo-WeekDayCommish.svg"
-                      alt="Ontraport logo"
+                      alt="League management project logo"
                       className="mb-1 h-[52px] w-[52px]"
                     />
                     <h3 className="m-0 text-[28px] font-semibold leading-tight text-[#252B3A]">
@@ -260,16 +259,16 @@ export function NewHomePageDraft() {
 
                   <div className="overflow-hidden rounded-[12px]">
                     <img
-                      src={thumbweekdayCommish}
-                      alt="Ontraport inbox showing customer conversations"
+                      src="/images/thumb-weekdayCommish.png"
+                      alt="League management application preview"
                       className="block h-auto w-full"
                     />
                   </div>
 
                   <div className="flex justify-end">
-                    <span
-                      aria-disabled="true"
-                      className="inline-flex cursor-default items-center gap-2 rounded-full bg-[#3D3D3D] px-6 py-3 text-[16px] font-medium text-white opacity-50"
+                    <a
+                      href="/local-legends"
+                      className="inline-flex items-center gap-2 rounded-full bg-[#3D3D3D] px-6 py-3 text-[16px] font-medium text-white no-underline transition-colors hover:bg-[#E34432]"
                     >
                       View
                       <span aria-hidden="true">
@@ -277,7 +276,7 @@ export function NewHomePageDraft() {
                           <path d="M6 4L9.95033 7.88215C10.0166 7.94724 10.0166 8.05276 9.95033 8.11785L6 12" stroke="#EFEDEB" strokeWidth="2" strokeLinecap="round" />
                         </svg>
                       </span>
-                    </span>
+                    </a>
                   </div>
                 </div>
             ))}
@@ -292,7 +291,7 @@ export function NewHomePageDraft() {
         aria-labelledby="at-a-glance-heading"
         className="mx-auto mb-8 w-full max-w-[1280px] px-4 "
       >
-        <div className="bg-[#F3F0ED] p-6 sm:p-10 gap-6 rounded-[32px] sm:p-10 lg:p-15">
+        <div className="bg-[#F3EEE8] p-6 sm:p-10 gap-6 rounded-[32px] sm:p-10 lg:p-15">
           <h2 id="at-a-glance-heading" className="font-['Poppins',sans-serif] mb-6 mt-0 text-[28px] font-semibold leading-[1.3] text-[#0f1629]">
             At a glance
           </h2>
