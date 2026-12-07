@@ -6,6 +6,7 @@ type UpNextSectionProps = {
   imageSrc: string;
   imageAlt: string;
   logoSrc?: string;
+  buttonHoverClassName?: string;
 };
 
 export function UpNextSection({
@@ -16,6 +17,7 @@ export function UpNextSection({
   imageSrc,
   imageAlt,
   logoSrc = '/images/Logo-op.svg',
+  buttonHoverClassName = 'hover:bg-[#1285FF]',
 }: UpNextSectionProps) {
   return (
     <section aria-labelledby="up-next-heading" className="font-['Poppins',sans-serif]">
@@ -45,7 +47,7 @@ export function UpNextSection({
           <div className="flex justify-end">
             <a
               href={href}
-              className="inline-flex items-center gap-2 rounded-full bg-[#3D3D3D] px-6 py-3 text-[16px] font-medium text-white no-underline transition-colors hover:bg-[#1285FF]"
+              className={`inline-flex items-center gap-2 rounded-full bg-[#3D3D3D] px-6 py-3 text-[16px] font-medium text-white no-underline transition-colors ${buttonHoverClassName}`}
             >
               View
               <span aria-hidden="true">
