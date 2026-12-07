@@ -180,9 +180,10 @@ export function OntraportInboxPage() {
           description="AI-first league management for adult rec league commissioners."
           tags={['League management', 'AI workflows', 'Scheduling']}
           href="/local-legends"
-          imageSrc="/images/ll-overview.png"
+          imageSrc="/images/thumb-weekdayCommish.png"
           imageAlt="Preview of the Local Legends league overview"
           logoSrc="/images/ll-logo.svg"
+          buttonHoverClassName="hover:bg-[#E34432]"
         />
 
         <ContactFooter />

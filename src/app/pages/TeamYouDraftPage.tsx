@@ -134,14 +134,14 @@ export function TeamYouDraftPage() {
             <p style={{ fontFamily: "'Poppins', sans-serif", fontWeight: 500, fontSize: 30, lineHeight: 1.3, color: '#0f1629', margin: 0 }}>
               Keep decisions connected to the work
             </p>
-            <p style={{ fontFamily: "'Poppins', sans-serif", fontWeight: 400, fontSize: 24, lineHeight: 1.5, color: '#0f1629', margin: 0 }}>
+            <p style={{ fontFamily: "'Poppins', sans-serif", fontWeight: 300, fontSize: 22, lineHeight: 1.5, color:'#0f1629', margin: 0 }}>
               TeamYou turns project context into a persistent decision spine—capturing the user problem, business goals, constraints, and key decisions alongside the design. As the work evolves, the AI coach uses that context to challenge assumptions and flag drift before it becomes rework.
             </p>
           </div>
         </div>
 
         {/* Introduction callout + spec image */}
-        <div style={{ backgroundColor: '#F3EEE8', textAlign: 'center', borderRadius: '32px 32px 32px 32px', width: '100%', overflow: 'hidden' }}>
+        <div style={{ backgroundColor: '#F2EFEB', textAlign: 'center', borderRadius: '32px 32px 32px 32px', width: '100%', overflow: 'hidden' }}>
           <div className="ty-feature-copy" style={{ display: 'flex', flexDirection: 'column',  alignItems: 'center', gap: '8px' }}>
             <p style={{ flex: '1 0 0', minWidth: 0, maxWidth: 800, textAlign: 'center', fontFamily: "'Poppins', sans-serif", fontWeight: 400, fontSize: 29, lineHeight: 'normal', color: '#0f1629', margin: 0 }}>
               Key decisions preserved alongside the final design
@@ -156,7 +156,7 @@ export function TeamYouDraftPage() {
         </div>
 
         {/* Confidence before handoff + editor image */}
-        <div style={{ backgroundColor: '#F3EEE8', textAlign: 'center', borderRadius: '32px 32px 32px 32px', width: '100%', overflow: 'hidden' }}>
+        <div style={{ backgroundColor: '#F2EFEB', textAlign: 'center', borderRadius: '32px 32px 32px 32px', width: '100%', overflow: 'hidden' }}>
           <div className="ty-feature-copy" style={{ display: 'flex', flexDirection: 'column',  alignItems: 'center',  gap: '8px' }}>
             <p style={{ flex: '1 0 0', minWidth: 0, maxWidth: 800, textAlign: 'center', width: '100%', fontFamily: "'Poppins', sans-serif", fontWeight: 400, fontSize: 29, lineHeight: 'normal', color: '#0f1629', margin: 0 }}>
               Confidence before handoff
@@ -171,7 +171,7 @@ export function TeamYouDraftPage() {
         </div>
 
         {/* Turn raw data into the right report */}
-        <div style={{ backgroundColor: '#F3EEE8', textAlign: 'center', borderRadius: '32px 32px 32px 32px', width: '100%', overflow: 'hidden' }}>
+        <div style={{ backgroundColor: '#F2EFEB', textAlign: 'center', borderRadius: '32px 32px 32px 32px', width: '100%', overflow: 'hidden' }}>
           <div className="ty-feature-copy" style={{ display: 'flex', flexDirection: 'column',  alignItems: 'center', gap: '8px' }}>
             <p style={{ flex: '1 0 0', minWidth: 0, maxWidth: 800, textAlign: 'center', width: '100%', fontFamily: "'Poppins', sans-serif", fontWeight: 400, fontSize: 29, lineHeight: 'normal', color: '#0f1629', margin: 0 }}>
               Turn raw data into the right report
@@ -190,7 +190,7 @@ export function TeamYouDraftPage() {
         </div>
 
         {/* Patterns section — centered layout */}
-        <div style={{ backgroundColor: '#F3EEE8', textAlign: 'center', borderRadius: '32px 32px 32px 32px', width: '100%', overflow: 'hidden' }}>
+        <div style={{ backgroundColor: '#F2EFEB', textAlign: 'center', borderRadius: '32px 32px 32px 32px', width: '100%', overflow: 'hidden' }}>
           <div className="ty-feature-copy" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 16 }}>
             <p style={{ textAlign: 'center', maxWidth: 800, fontFamily: "'Poppins', sans-serif", fontWeight: 400, fontSize: 29, lineHeight: 'normal', color: '#0f1629', margin: 0 }}>
               Find Relevant Patterns
@@ -205,7 +205,7 @@ export function TeamYouDraftPage() {
         </div>
 
         {/* Know what to work on next */}
- <div style={{ backgroundColor: '#F3EEE8', textAlign: 'center', borderRadius: '32px 32px 32px 32px', width: '100%', overflow: 'hidden' }}>
+ <div style={{ backgroundColor: '#F2EFEB', textAlign: 'center', borderRadius: '32px 32px 32px 32px', width: '100%', overflow: 'hidden' }}>
           <div className="ty-feature-copy" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 16 }}>
             <p style={{ textAlign: 'center', maxWidth: 800, fontFamily: "'Poppins', sans-serif", fontWeight: 400, fontSize: 29, lineHeight: 'normal', color: '#0f1629', margin: 0 }}>
               Know what to work on next
